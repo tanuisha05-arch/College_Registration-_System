@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Graphic Era - College Registration</title>
+  <link href="register.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <img src="photo.jpg" alt="Graphic Era Logo" id="logo"/>
+    <h1>Graphic Era - College Registration Portal</h1>
+    <button class="toggle-dark" onclick="toggleDarkMode()">Toggle Dark Mode</button>
+  </header>
+
+  <nav>
+    <a href="#" onclick="showSection('home')">Home</a>
+    <a href="#" onclick="showSection('about')">About</a>
+    <a href="#" onclick="showSection('contact')">Contact</a>
+    <a href="#" onclick="showSection('register')">Register</a>
+    <a href="#" onclick="showSection('view')">View Data</a>
+  </nav>
+
+  <div class="container">
+    <div id="home" class="section active">
+      <h2>Welcome to Graphic Era College</h2>
+      <p>
+        Graphic Era Deemed to be University is a hub of academic excellence,
+        innovation, and vibrant student life. Our college registration portal
+        allows students to easily register for various undergraduate and
+        postgraduate programs.
+      </p>
+      <ul>
+        <li>Smart Campus with Digital Learning</li>
+        <li>World-class Placement Cell</li>
+        <li>Scholarships for Meritorious Students</li>
+        <li>Top NIRF Ranking & International Collaborations</li>
+      </ul>
+    </div>
+
+    <div id="about" class="section">
+      <h2>About Us</h2>
+      <p>
+        Established in 1996, Graphic Era is known for providing a strong
+        foundation in core academic disciplines while fostering innovation and
+        leadership.
+      </p>
+      <ul>
+        <li>NAAC A+ Accreditation</li>
+        <li>Highly qualified faculty with industry experience</li>
+        <li>Labs, Hackathons, Start-up Incubation Centers</li>
+      </ul>
+    </div>
+
+    <div id="contact" class="section">
+      <h2>Contact Us</h2>
+      <p>Email: admissions@geu.ac.in</p>
+      <p>Phone: +91-135-2643421</p>
+      <p>Location: Bell Road, Clement Town, Dehradun, Uttarakhand</p>
+    </div>
+
+    <div id="register" class="section">
+      <h2>Student Registration Form</h2>
+      <form id="regForm">
+        <input type="text" id="name" placeholder="Full Name" required />
+        
+        <input type="email" id="email" placeholder="Email ID" required />
+
+        <input
+          type="tel"
+          id="phone"
+          placeholder="Phone Number"
+          required
+          pattern="[0-9]{10}"
+        />
+        <select id="course" required>
+          <option value="">Select Course</option>
+          <option value="BCA">BCA</option>
+          <option value="B.Tech">B.Tech</option>
+          <option value="BBA">BBA</option>
+          <option value="B.Com">B.Com</option>
+        </select>
+        <input type="file" id="photo" accept="image/*" onchange="previewImage()" />
+        <img id="imagePreview" class="preview" style="display: none" />
+        <button type="submit">Submit</button>
+        <p id="confirmation" class="confirmation"></p>
+      </form>
+    </div>
+
+    <div id="view" class="section">
+      <h2>Registered Students</h2>
+      <div id="dataDisplay"></div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Graphic Era Deemed to be University. All rights reserved.
+  </footer>
+
+  <script src="register.js"></script>
+  </script>
+</body>
+</html>

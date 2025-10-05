@@ -1,0 +1,330 @@
+<!-- Updated College Registration HTML with Search Feature and Expanded Content -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Registration - Graphic Era</title>
+  <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --main-color: pink;
+      --highlight-color: red;
+      --light-bg: black;
+      --text-dark: green;
+      --text-light: orange;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--light-bg);
+      color: var(--text-dark);
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header, footer {
+      background-color: var(--main-color);
+      color: var(--text-light);
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+   header h1 {
+  flex: 1;
+  text-align: center;
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+    
+
+    header img {
+      height: 80px;
+    }
+
+    nav {
+      background-color: var(--main-color);
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--text-light);
+      text-decoration: none;
+      font-weight: 600;
+      position: relative;
+    }
+
+    nav a::after {
+      content: '';
+      display: block;
+      height: 2px;
+      background: var(--highlight-color);
+      width: 0;
+      transition: width 0.3s;
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    nav a:hover {
+      color: var(--highlight-color);
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      flex: 1;
+    }
+
+    h2 {
+      color: var(--main-color);
+    }
+
+    .page { display: none; }
+    .active { display: block; }
+
+    input, select, button {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    input[type="file"] {
+      padding: 8px;
+    }
+
+    #searchInput {
+      margin-top: 10px;
+      margin-bottom: 10px;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+
+    button {
+      background-color: var(--main-color);
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #660000;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+
+      margin-top: 20px;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 14px;
+      margin-top: auto;
+    }
+
+    footer a {
+      color:black ;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+      <img src="photo.jpg" alt="Graphic Era Logo" id="logo"/>
+    <h1>College Registration System</h1>
+  </header>
+
+  <nav>
+    <a href="#" onclick="showPage('home')">Home</a>
+    <a href="#" onclick="showPage('about')">About</a>
+    <a href="#" onclick="showPage('contact')">Contact</a>
+    <a href="#" onclick="showPage('register')">Register</a>
+    <a href="#" onclick="showPage('view')">View Registrations</a>
+  </nav>
+
+  <div class="container">
+    <div id="home" class="page active">
+      <h2>Welcome to Graphic Era</h2>
+      <p>Welcome to the official college registration system of Graphic Era (Deemed to be University). Here you can register for academic programs, upload your photo, and track your registration status. Use the menu to learn more about the institution, get in touch with us, or complete your application.</p>
+      
+
+      
+<section class="about">
+  
+  <p>
+    Graphic Era Deemed to be University is a hub of academic excellence, innovation, and vibrant student life.
+    Our college registration portal allows students to easily register for various undergraduate and postgraduate programs.
+  </p>
+
+   <ul>
+        <li>Smart Campus with Digital Learning</li>
+        <li>World-class Placement Cell</li>
+        <li>Scholarships for Meritorious Students</li>
+        <li>Top NIRF Ranking & International Collaborations</li>
+      </ul>
+
+    </div>
+
+    <div id="about" class="page">
+      <h2>About Graphic Era University</h2>
+      <p>Graphic Era (Deemed to be University) is recognized for academic excellence and global standards. Our programs span engineering, computer applications, business, and humanities. We foster research, innovation, and holistic development through top-tier faculty and advanced infrastructure.</p>
+      <p>
+        Established in 1996, Graphic Era is known for providing a strong
+        foundation in core academic disciplines while fostering innovation and
+        leadership.
+      </p>
+      <ul>
+        <li>NAAC A+ Accreditation</li>
+        <li>Highly qualified faculty with industry experience</li>
+        <li>Labs, Hackathons, Start-up Incubation Centers</li>
+      </ul>
+
+    </div>
+
+    <div id="contact" class="page">
+      <h2>Contact Us</h2>
+      <p>For queries regarding registration, admissions, or programs, you can reach us at:</p>
+      <p>Email: <a href="mailto:info@geu.ac.in">info@geu.ac.in</a></p>
+      <p>Phone: +91-135-2643421</p>
+      <p>Website: <a href="https://www.geu.ac.in" target="_blank">www.geu.ac.in</a></p>
+      <p>Campus: 566/6, Bell Road, Clement Town, Dehradun, Uttarakhand, India</p>
+    </div>
+
+    <div id="register" class="page">
+      <h2>Register for Admission</h2>
+      <form id="registrationForm">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+
+        <label for="course">Course</label>
+        <select id="course" required>
+          <option value="">--Select--</option>
+          <option>BCA</option>
+          <option>B.Tech</option>
+          <option>MBA</option>
+        </select>
+
+        <label for="year">Year</label>
+        <select id="year" required>
+          <option value="">--Select--</option>
+          <option>1st</option>
+          <option>2nd</option>
+          <option>3rd</option>
+          <option>4th</option>
+        </select>
+
+        <label for="photo">Upload Photo</label>
+        <input type="file" id="photo" accept="image/*">
+
+        <button type="submit">Submit Registration</button>
+      </form>
+      <p id="registerMsg" style="color: green; font-weight: bold;"></p>
+    </div>
+
+    <div id="view" class="page">
+      <h2>Registered Students</h2>
+      <input type="text" id="searchInput" placeholder="Search by name, email, or course...">
+      <table>
+        <thead>
+          <tr><th>Name</th><th>Email</th><th>Course</th><th>Year</th></tr>
+        </thead>
+        <tbody id="dataBody">
+          <!-- Data will appear here -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Graphic Era (Deemed to be University)</p>
+    <p><a href="https://www.geu.ac.in" target="_blank">Visit Official University Website</a></p>
+  </footer>
+
+  <script>
+    function showPage(id) {
+      document.querySelectorAll('.page').forEach(page => page.classList.remove('active'));
+      const target = document.getElementById(id);
+      if (target) target.classList.add('active');
+      if (id === 'view') loadData();
+    }
+
+    document.getElementById('registrationForm')?.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const course = document.getElementById('course').value;
+      const year = document.getElementById('year').value;
+      const photo = document.getElementById('photo').files[0]?.name || 'Not Provided';
+
+      const data = { name, email, course, year, photo };
+      const all = JSON.parse(localStorage.getItem('students')) || [];
+      all.push(data);
+      localStorage.setItem('students', JSON.stringify(all));
+
+      document.getElementById('registerMsg').innerText = 'Registration successful!';
+      document.getElementById('registrationForm').reset();
+    });
+
+    function loadData() {
+      const data = JSON.parse(localStorage.getItem('students')) || [];
+      const tbody = document.getElementById('dataBody');
+      const searchInput = document.getElementById('searchInput');
+
+      function render(filter = '') {
+        tbody.innerHTML = '';
+        data.filter(d => Object.values(d).join(' ').toLowerCase().includes(filter.toLowerCase()))
+            .forEach(d => {
+              tbody.innerHTML += `<tr><td>${d.name}</td><td>${d.email}</td><td>${d.course}</td><td>${d.year}</td></tr>`;
+            });
+      }
+
+      render();
+
+      searchInput?.addEventListener('input', () => {
+        render(searchInput.value);
+      });
+    }
+  </script>
+</body>
+</html>

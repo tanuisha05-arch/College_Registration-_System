@@ -1,0 +1,126 @@
+body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f2f2f2;
+      color: #333;
+      transition: background-color 0.3s, color 0.3s;
+    }
+	img{
+ height: 100px;
+ width: 100px;
+}
+    .dark-mode {
+      background-color: #121212;
+      color: #ffffff;
+    }
+
+    header {
+      background-color: #8B0000;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+      position: relative;
+    }
+
+    header img {
+      width: 60px;
+      position: absolute;
+      left: 1rem;
+      top: 1rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      background-color: #b22222;
+      padding: 0.75rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: yellow;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+
+    .section {
+      display: none;
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    input,
+    select {
+      padding: 0.75rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .preview {
+      max-width: 200px;
+      margin-top: 10px;
+    }
+
+    .confirmation {
+      color: green;
+      font-weight: bold;
+    }
+
+    .toggle-dark {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      background: #fff;
+      color: #8B0000;
+      border: none;
+      padding: 0.5rem 1rem;
+      cursor: pointer;
+      border-radius: 5px;
+      font-weight: bold;
+      z-index: 10;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .toggle-dark:hover {
+      background-color: #8B0000;
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #8B0000;
+      color: white;
+      margin-top: 2rem;
+      font-weight: bold;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    /* Footer style for dark mode */
+    .dark-mode footer {
+      background: #330000;
+      color: #eee;
+    }
